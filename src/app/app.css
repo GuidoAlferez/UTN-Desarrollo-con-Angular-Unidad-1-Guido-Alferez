@@ -1,0 +1,10 @@
+#image{
+    display: flex;
+    width: 700px;
+    height: 300px;
+    gap:10px;
+    margin-top:20px
+}
+h1{
+    margin-bottom: 30px;
+}
